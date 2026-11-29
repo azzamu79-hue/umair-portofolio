@@ -4,7 +4,7 @@ export const site = {
   name: "Umair Ansharullah Azzam",
   shortName: "Umair",
   // TODO: replace with the real domain once deployed (used for SEO + sitemap).
-  url: "https://azzam.example.com",
+  url: "https://umairazzam.vercel.app",
   description:
     "Umair — runner, coach and sports science student, based in Yogyakarta & Tenggarong.",
   roles: ["Runner", "Coach", "Sports science student"],
