@@ -4,6 +4,7 @@ import { education } from "@/content/coaching";
 
 const facts = [
   { k: "Based", v: "Yogyakarta & Tenggarong, Indonesia" },
+  { k: "Leads", v: "Founder & Director, Mahakam Run Lab" },
   { k: "Studying", v: `${education.what}, ${education.where}` },
   { k: "Runs", v: "Road · Distance · Trail" },
   { k: "Coaches", v: "Kids to adults" },
