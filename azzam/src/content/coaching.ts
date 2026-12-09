@@ -10,12 +10,13 @@ export const principles: { title: string; line: string }[] = [
 
 // Where I coach (from the CV).
 export const coachingRoles: { where: string; what: string; when: string; href?: string }[] = [
+  { where: "Mahakam Run Lab", what: "Founder & Director", when: "Now", href: "https://instagram.com/mahakamrunlab" },
   { where: "In House Sports Research", what: "Coach", when: "Now", href: "https://instagram.com/inhousesportsresearch" },
   { where: "SELABORA UNY", what: "Kids Athletics coach", when: "2025 – now" },
   { where: "UGM Faculty of Engineering", what: "Athletics coach, PORSENIGAMA", when: "2026" },
   { where: "SMA International Budi Mulia Dua", what: "Athletics coach", when: "2025" },
-  { where: "SMAN 2 Ngaglik, Sleman", what: "KKO Athletics & Strength Neuromuscular Conditioning coach", when: "" },
-  { where: "No Gadget Fitness & For Active Man & Kids", what: "PG TK Budi Mulia Dua Foundation", when: "" },
+  { where: "SMAN 2 Ngaglik, Sleman", what: "KKO Athletics & Strength Neuromuscular Conditioning coach", when: "2026" },
+  { where: "No Gadget Fitness & For Active Man & Kids", what: "PG TK Budi Mulia Dua Foundation", when: "2026 – now" },
   { where: "UKM Athletics POLBANGTAN", what: "Athletics coach", when: "2026" },
 ];
 
